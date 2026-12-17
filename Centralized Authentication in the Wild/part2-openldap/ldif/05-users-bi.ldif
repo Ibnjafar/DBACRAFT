@@ -9,7 +9,7 @@ objectClass: inetOrgPerson
 uid: user_zainab_bi
 cn: Zainab
 sn: BI
-mail: zainab@dbacraft.com
+mail: zainab@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_chong_bi,ou=people,dc=dbacraft,dc=com
@@ -17,7 +17,7 @@ objectClass: inetOrgPerson
 uid: user_chong_bi
 cn: Chong
 sn: BI
-mail: chong@dbacraft.com
+mail: chong@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_anita_bi,ou=people,dc=dbacraft,dc=com
@@ -25,7 +25,7 @@ objectClass: inetOrgPerson
 uid: user_anita_bi
 cn: Anita
 sn: BI
-mail: anita@dbacraft.com
+mail: anita@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_faiz_bi,ou=people,dc=dbacraft,dc=com
@@ -33,7 +33,7 @@ objectClass: inetOrgPerson
 uid: user_faiz_bi
 cn: Faiz
 sn: BI
-mail: faiz@dbacraft.com
+mail: faiz@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_preeti_bi,ou=people,dc=dbacraft,dc=com
@@ -41,5 +41,5 @@ objectClass: inetOrgPerson
 uid: user_preeti_bi
 cn: Preeti
 sn: BI
-mail: preeti@dbacraft.com
+mail: preeti@dbacraft.internal
 userPassword: CHANGE_ME

@@ -9,7 +9,7 @@ objectClass: inetOrgPerson
 uid: user_ahmad_dba
 cn: Ahmad
 sn: DBA
-mail: ahmad@dbacraft.com
+mail: ahmad@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_siti_dba,ou=people,dc=dbacraft,dc=com
@@ -17,7 +17,7 @@ objectClass: inetOrgPerson
 uid: user_siti_dba
 cn: Siti
 sn: DBA
-mail: siti@dbacraft.com
+mail: siti@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_wei_dba,ou=people,dc=dbacraft,dc=com
@@ -25,7 +25,7 @@ objectClass: inetOrgPerson
 uid: user_wei_dba
 cn: Wei
 sn: DBA
-mail: wei@dbacraft.com
+mail: wei@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_priya_dba,ou=people,dc=dbacraft,dc=com
@@ -33,7 +33,7 @@ objectClass: inetOrgPerson
 uid: user_priya_dba
 cn: Priya
 sn: DBA
-mail: priya@dbacraft.com
+mail: priya@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_hafiz_dba,ou=people,dc=dbacraft,dc=com
@@ -41,7 +41,7 @@ objectClass: inetOrgPerson
 uid: user_hafiz_dba
 cn: Hafiz
 sn: DBA
-mail: hafiz@dbacraft.com
+mail: hafiz@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_kavitha_dba,ou=people,dc=dbacraft,dc=com
@@ -49,5 +49,5 @@ objectClass: inetOrgPerson
 uid: user_kavitha_dba
 cn: Kavitha
 sn: DBA
-mail: kavitha@dbacraft.com
+mail: kavitha@dbacraft.internal
 userPassword: CHANGE_ME

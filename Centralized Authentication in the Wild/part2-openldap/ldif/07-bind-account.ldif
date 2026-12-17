@@ -13,5 +13,5 @@ objectClass: inetOrgPerson
 uid: svc_ldap_bind_ro
 cn: LDAP Bind Service
 sn: BindRO
-mail: svc-ldap-bind@dbacraft.com
+mail: svc-ldap-bind@dbacraft.internal
 userPassword: CHANGE_ME

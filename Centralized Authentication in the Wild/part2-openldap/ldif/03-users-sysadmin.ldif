@@ -9,7 +9,7 @@ objectClass: inetOrgPerson
 uid: user_farah_sysadmin
 cn: Farah
 sn: SysAdmin
-mail: farah@dbacraft.com
+mail: farah@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_kumar_sysadmin,ou=people,dc=dbacraft,dc=com
@@ -17,7 +17,7 @@ objectClass: inetOrgPerson
 uid: user_kumar_sysadmin
 cn: Kumar
 sn: SysAdmin
-mail: kumar@dbacraft.com
+mail: kumar@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_aisyah_sysadmin,ou=people,dc=dbacraft,dc=com
@@ -25,7 +25,7 @@ objectClass: inetOrgPerson
 uid: user_aisyah_sysadmin
 cn: Aisyah
 sn: SysAdmin
-mail: aisyah@dbacraft.com
+mail: aisyah@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_jason_sysadmin,ou=people,dc=dbacraft,dc=com
@@ -33,7 +33,7 @@ objectClass: inetOrgPerson
 uid: user_jason_sysadmin
 cn: Jason
 sn: SysAdmin
-mail: jason@dbacraft.com
+mail: jason@dbacraft.internal
 userPassword: CHANGE_ME
 
 dn: uid=user_nadia_sysadmin,ou=people,dc=dbacraft,dc=com
@@ -41,5 +41,5 @@ objectClass: inetOrgPerson
 uid: user_nadia_sysadmin
 cn: Nadia
 sn: SysAdmin
-mail: nadia@dbacraft.com
+mail: nadia@dbacraft.internal
 userPassword: CHANGE_ME
